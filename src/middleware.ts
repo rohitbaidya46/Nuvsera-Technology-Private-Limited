@@ -76,7 +76,8 @@ export function middleware(req: NextRequest) {
 export const config = {
   matcher: [
     {
-      source: "/((?!_next/static|_next/image|favicon.ico|icon.svg|media/).*)",
+      // games/ is a static game with its own CSP, set in next.config.ts.
+      source: "/((?!_next/static|_next/image|favicon.ico|icon.svg|media/|games/).*)",
       missing: [{ type: "header", key: "next-router-prefetch" }],
     },
   ],
