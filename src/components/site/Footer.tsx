@@ -69,6 +69,7 @@ export function Footer({ settings, services }: { settings: SiteSettings; service
               {[["/about", "About Us"], ["/products/ns-exchange", "NS Exchange"], ["/portfolio", "Portfolio"], ["/process", "Our Process"], ["/careers", "Careers"], ["/blog", "Insights"], ["/contact", "Contact Us"], ["/get-a-quote", "Get a Quote"]].map(([h, l]) => (
                 <li key={h}><Link href={h} className="hover:text-white">{l}</Link></li>
               ))}
+              <li><a href="/games/ridge-rush" className="hover:text-white">Games</a></li>
             </ul>
           </div>
           <div>
