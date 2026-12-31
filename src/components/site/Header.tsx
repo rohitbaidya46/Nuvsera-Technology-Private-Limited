@@ -100,6 +100,8 @@ export function Header({ services, phone, logoUrl }: { services: NavService[]; p
           </Dropdown>
           <Link href="/products/ns-exchange" className={linkCls("/products")}>NS Exchange</Link>
           <Link href="/portfolio" className={linkCls("/portfolio")}>Portfolio</Link>
+          {/* Plain <a>: /games/ridge-rush is a static page outside the Next.js app, so it needs a full page load. */}
+          <a href="/games/ridge-rush" className={linkCls("/games")}>Games</a>
           <Dropdown label="Company" active={COMPANY.some((c) => pathname.startsWith(c.href))}>
             <ul className="w-56 rounded-2xl border border-line bg-card p-2 shadow-xl">
               {COMPANY.map((c) => (
@@ -155,6 +157,9 @@ export function Header({ services, phone, logoUrl }: { services: NavService[]; p
                 <Link href={l.href} className="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-fg hover:bg-surface">{l.label}</Link>
               </li>
             ))}
+            <li>
+              <a href="/games/ridge-rush" className="block rounded-lg px-2 py-2.5 text-[15px] font-medium text-fg hover:bg-surface">Games</a>
+            </li>
           </ul>
           <div className="mt-6 grid gap-3">
             <Link href="/get-a-quote" className="btn-gold w-full">Get a Free Quote</Link>
